@@ -1,0 +1,12 @@
+{
+  "id": "./index.html",
+  "name": "身心障礙特考｜總題庫與模擬考",
+  "short_name": "身障特考",
+  "lang": "zh-TW",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f8",
+  "theme_color": "#123b45",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
