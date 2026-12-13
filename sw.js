@@ -1,4 +1,4 @@
-const CACHE_NAME = "disability-exam-offline-v1";
+const CACHE_NAME = "disability-exam-offline-v2";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -24,3 +24,4 @@ self.addEventListener("fetch", event => {
     return response;
   })));
 });
+
