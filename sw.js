@@ -1,4 +1,4 @@
-const CACHE_NAME = "disability-exam-offline-v6";
+const CACHE_NAME = "disability-exam-offline-v7";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -6,7 +6,8 @@ const APP_FILES = [
   "./icon.svg",
   "./questionPages.js",
   "./questions.js",
-  "./essayCards.js"
+  "./essayCards.js",
+  "./highlights.js"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
