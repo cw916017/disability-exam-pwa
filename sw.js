@@ -1,4 +1,4 @@
-const CACHE_NAME = "disability-exam-offline-v8";
+const CACHE_NAME = "disability-exam-offline-v9";
 const APP_FILES = [
   "./",
   "./index.html",
