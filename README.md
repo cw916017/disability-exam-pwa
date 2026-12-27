@@ -4,8 +4,9 @@
 
 ## Demo
 
+- 線上 Demo（GitHub Pages）：https://cw916017.github.io/disability-exam-pwa/
 - 原始碼與專案頁：https://github.com/cw916017/disability-exam-pwa
-- 部署於 GitHub Pages；第一次用 iPhone Safari 連網開啟後，透過「分享 → 加入主畫面」安裝，之後從主畫面啟動即可離線使用。
+- 第一次用 iPhone Safari 連網開啟 Demo 後，透過「分享 → 加入主畫面」安裝，之後從主畫面啟動即可離線使用。
 
 ## 功能
 
