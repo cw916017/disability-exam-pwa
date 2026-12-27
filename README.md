@@ -1,11 +1,33 @@
-# 身障特考離線模擬考
+# 身障特考離線刷題 App（disability-exam-pwa）
 
-GitHub Pages root site for an installable offline study app (PWA).
+讓身心障礙特考考生在手機上離線刷 108–115 年歷屆試題、看高頻重點、練申論答題架構的 PWA，不用網路也能讀。
 
-- First visit: open the HTTPS Pages URL in iPhone Safari while online.
-- Install: Share → Add to Home Screen.
-- After the service worker caches the app, launch from the Home Screen for offline use.
-- The app includes study explanations for 108–115 exam records and only puts questions with all four OCR options into the mock exam.
-- OCR caveats are documented in `OCR辨識與題庫狀態.md`.
+## Demo
 
-All app assets are in the repository root; `index.html` is the entry point.
+- 原始碼與專案頁：https://github.com/cw916017/disability-exam-pwa
+- 部署於 GitHub Pages；第一次用 iPhone Safari 連網開啟後，透過「分享 → 加入主畫面」安裝，之後從主畫面啟動即可離線使用。
+
+## 功能
+
+- **歷屆題庫**：108–115 年身障特考選擇題 1,715 題，附答案與解析；只有四個選項都完整辨識的題目才會進入模擬考。
+- **申論複習卡**：132 張，依科目與年份整理歷屆申論題目。
+- **⭐ 學習重點**：13 科共 220 個高頻主題，可依科目篩選、關鍵字搜尋，每個主題附出現年份與題數、核心觀念、易錯提醒與代表題。
+- **🎯 三等一般行政刷題**：586 題完整題目，可選科目或混合、題數與隨機順序，即時批改並顯示解析；答錯的題目自動存進錯題本（localStorage），可專練錯題、看錯題清單。
+- **先看考試重點分析**：刷題前先看 100 個高頻主題（依歷屆出現題數排序），點開看核心觀念與易錯提醒，再開始刷題。
+- **✍️ 申論答題模板**：通用五段答題骨架（定義 → 理論/類型 → 優缺點 → 實例 → 結論），加上政治學、公共政策各 10 個高頻主題模板，依 111–115 年實際申論題歸納，附考過年份、必寫關鍵詞與結論範例。
+- **離線可用**：Service Worker 快取全部題庫與頁面，安裝後無網路也能刷題。
+
+## 使用技術
+
+- HTML / CSS / JavaScript（無框架，題庫以 JS 資料檔載入）
+- PWA：Service Worker 離線快取 + Web App Manifest，可安裝到手機主畫面
+- localStorage：錯題本與作答紀錄保存在裝置本機
+- GitHub Pages：靜態部署
+
+## 本機執行
+
+用瀏覽器直接開啟 `index.html`，或在專案目錄跑任何靜態伺服器（例如 `python3 -m http.server`）後開啟 `http://localhost:8000`。Service Worker 離線快取需要 HTTPS 或 localhost 環境。
+
+## 資料說明
+
+題目由歷屆試題 OCR 辨識整理，辨識狀態與限制記錄在 [`OCR辨識與題庫狀態.md`](OCR辨識與題庫狀態.md)；iPhone 安裝步驟見 [`iPhone安裝說明.md`](iPhone安裝說明.md)。
